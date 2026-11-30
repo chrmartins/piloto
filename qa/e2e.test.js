@@ -1,3 +1,4 @@
+/* global fetch */
 // Testes QA E2E/integração: backend real + proxy do Vite real + renderização do frontend.
 import { describe, it, expect, beforeAll, afterAll } from "vitest";
 import { createServer } from "vite";
